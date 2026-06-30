@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nattawut Sureesong | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<!-- Floating particles canvas -->
+<canvas id="particles" aria-hidden="true"></canvas>
+
+<!-- Loading Screen -->
+<div class="loader" id="loader">
+  <div class="loader-logo">NS<span>.</span></div>
+  <div class="loader-spinner"></div>
+  <p class="loader-text">Loading portfolio…</p>
+</div>
+
+<!-- Scroll progress indicator -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- Navigation -->
+<header>
+  <nav class="navbar" id="navbar">
+    <a href="#hero" class="logo">NS<span>.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+      <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+      <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+      <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+      <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+      <li><a href="#certificates" class="nav-link" data-section="certificates">Certificates</a></li>
+      <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main-content">
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="bg-gradient"></div>
+    <div class="container hero-content">
+      <div class="hero-image">
+        <div class="profile-placeholder">
+          <i class="fa-solid fa-user" aria-hidden="true"></i>
+        </div>
+        <span class="status-dot"></span>
+      </div>
+      <p class="hero-greet">สวัสดีครับ ผมคือ</p>
+      <h1 class="hero-name"><span class="text-gradient">Nattawut</span> Sureesong</h1>
+      <h2 class="hero-title">
+        <span id="typedText"></span><span class="cursor">|</span>
+      </h2>
+      <p class="hero-desc">นักศึกษาสาย Computer Science ผู้สร้าง AI Agent, Workflow Automation
+        และเกมจากไอเดียสู่ของจริง พร้อมเรียนรู้และพัฒนาเทคโนโลยีใหม่อยู่เสมอ</p>
+      <div class="hero-buttons">
+        <a href="#" class="btn btn-primary" download><i class="fa-solid fa-download" aria-hidden="true"></i> Download Resume</a>
+        <a href="#contact" class="btn btn-outline"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Contact Me</a>
+      </div>
+    </div>
+    <a href="#about" class="scroll-down" aria-label="Scroll down">
+      <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+    </a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <p class="section-tag reveal">Get To Know</p>
+      <h2 class="section-title reveal">About Me</h2>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>ผมตั้งใจศึกษาต่อด้าน Computer Science เพราะเชื่อว่าเทคโนโลยีจะเป็นกลไกสำคัญในการเปลี่ยนแปลงโลก
+          ผมหลงใหลในการเขียนโปรแกรม การแก้ปัญหา และการสร้างนวัตกรรมผ่านคอมพิวเตอร์ พื้นฐานคณิตศาสตร์และตรรกะ
+          ทำให้ผมมีกระบวนการคิดวิเคราะห์อย่างเป็นระบบ ซึ่งจะเป็นรากฐานสำคัญในการเรียนรู้และพัฒนาตนเองต่อไป</p>
+          <p>ผมมีประสบการณ์ตรงจากการพัฒนา AI Sale Agent บน n8n และ LINE Chat, ระบบ Workflow Automation,
+          การออกแบบเกม Horror 2D และงาน UX/UI Design จริง</p>
+
+          <div class="info-cards">
+            <div class="info-card glass">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              <div><span>Email</span><p>sureesongnuttawut@gmail.com</p></div>
+            </div>
+            <div class="info-card glass">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <div><span>Phone</span><p>095-942-3336</p></div>
+            </div>
+            <div class="info-card glass">
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <div><span>Location</span><p>ลาดพร้าว, กรุงเทพฯ</p></div>
+            </div>
+            <div class="info-card glass">
+              <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+              <div><span>GPAX</span><p>3.64</p></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stats reveal">
+          <div class="stat-card glass">
+            <i class="fa-solid fa-diagram-project" aria-hidden="true"></i>
+            <h3 class="counter" data-target="4">0</h3>
+            <p>Projects</p>
+          </div>
+          <div class="stat-card glass">
+            <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+            <h3 class="counter" data-target="3">0</h3>
+            <p>Certificates</p>
+          </div>
+          <div class="stat-card glass">
+            <i class="fa-solid fa-people-group" aria-hidden="true"></i>
+            <h3 class="counter" data-target="2">0</h3>
+            <p>Tech Events</p>
+          </div>
+          <div class="stat-card glass">
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <h3 class="counter" data-target="3.64">0</h3>
+            <p>GPAX</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section section-alt">
+    <div class="container">
+      <p class="section-tag reveal">My Journey</p>
+      <h2 class="section-title reveal">Education</h2>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass">
+            <span class="timeline-year">2553</span>
+            <h3>โรงเรียนโชคชัย</h3>
+            <p class="timeline-degree">ระดับประถมศึกษา</p>
+            <p>เริ่มต้นการศึกษาขั้นพื้นฐาน ปลูกฝังนิสัยใฝ่เรียนรู้</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass">
+            <span class="timeline-year">2559</span>
+            <h3>โรงเรียนสตรีวิทยา 2</h3>
+            <p class="timeline-degree">ระดับมัธยมศึกษาตอนต้น</p>
+            <p>พัฒนาทักษะพื้นฐานด้านคณิตศาสตร์และวิทยาศาสตร์</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass">
+            <span class="timeline-year">2562 – ปัจจุบัน</span>
+            <h3>วิทยาลัยเทคโนโลยีสยามบริหารธุรกิจ (SBAC)</h3>
+            <p class="timeline-degree">ระดับ ปวช. สาขาเทคโนโลยีสารสนเทศ</p>
+            <p>เกรดเฉลี่ยสะสม 3.64 — มุ่งเน้นการพัฒนา AI, Automation และ Programming</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <div class="container">
+      <p class="section-tag reveal">What I Know</p>
+      <h2 class="section-title reveal">Skills</h2>
+
+      <div class="skills-grid">
+        <div class="skill-category glass reveal">
+          <h3><i class="fa-solid fa-code" aria-hidden="true"></i> Programming Languages</h3>
+          <div class="skill-item">
+            <div class="skill-head"><span>Python</span><span>95%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-width="95"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-head"><span>Java</span><span>80%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-head"><span>SQL</span><span>90%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-width="90"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-category glass reveal">
+          <h3><i class="fa-solid fa-globe" aria-hidden="true"></i> Web Development</h3>
+          <div class="skill-item">
+            <div class="skill-head"><span>HTML / CSS</span><span>90%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-head"><span>JSON / APIs</span><span>85%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-head"><span>UX/UI Design (Figma)</span><span>88%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-width="88"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-category glass reveal">
+          <h3><i class="fa-solid fa-database" aria-hidden="true"></i> Database</h3>
+          <div class="skill-item">
+            <div class="skill-head"><span>SQL Database</span><span>90%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-head"><span>Google Sheets as DB</span><span>92%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-width="92"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-category glass reveal">
+          <h3><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i> Tools</h3>
+          <div class="skill-item">
+            <div class="skill-head"><span>n8n Automation</span><span>95%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-width="95"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-head"><span>Construct 3</span><span>85%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-head"><span>Figma / MediBang</span><span>85%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-width="85"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <p class="section-tag reveal">My Work</p>
+      <h2 class="section-title reveal">Projects</h2>
+
+      <div class="projects-grid">
+
+        <article class="project-card glass reveal">
+          <div class="project-img"><i class="fa-solid fa-robot" aria-hidden="true"></i></div>
+          <div class="project-body">
+            <h3>AI Sale Agent on n8n &amp; LINE</h3>
+            <p>ผู้ช่วยขายรถมอเตอร์ไซค์อัตโนมัติ ช่วยลูกค้าเลือกรุ่น คำนวณค่างวด เปรียบเทียบราคา และค้นหาร้านในพื้นที่ผ่าน LINE Chat</p>
+            <div class="tech-tags"><span>n8n</span><span>LLM</span><span>LINE API</span></div>
+            <div class="project-links">
+              <a href="#" class="btn-small"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+              <a href="#" class="btn-small btn-small-primary"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glass reveal">
+          <div class="project-img"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></div>
+          <div class="project-body">
+            <h3>Workflow Automation — LINE Notification</h3>
+            <p>ระบบแจ้งเตือนดีลเลอร์อัตโนมัติพร้อมข้อมูลลูกค้า ติดตามและตรวจสอบสถานะการติดต่อแบบเรียลไทม์</p>
+            <div class="tech-tags"><span>n8n</span><span>Webhook</span><span>Google Sheets</span></div>
+            <div class="project-links">
+              <a href="#" class="btn-small"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+              <a href="#" class="btn-small btn-small-primary"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glass reveal">
+          <div class="project-img"><i class="fa-solid fa-gamepad" aria-hidden="true"></i></div>
+          <div class="project-body">
+            <h3>Game: "The Nightmare"</h3>
+            <p>เกม Horror 2D สอดแทรก Puzzle ผู้เล่นรับบทเด็กหนุ่มที่ต้องปลุกตัวเองจากฝันร้ายในโรงเรียนเก่า</p>
+            <div class="tech-tags"><span>Construct 3</span><span>MediBang</span><span>Game Design</span></div>
+            <div class="project-links">
+              <a href="#" class="btn-small"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+              <a href="#" class="btn-small btn-small-primary"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glass reveal">
+          <div class="project-img"><i class="fa-solid fa-pen-ruler" aria-hidden="true"></i></div>
+          <div class="project-body">
+            <h3>UX/UI: เว็บไซต์ข่าวสารวงการเกม</h3>
+            <p>ออกแบบแพลตฟอร์มติดตามข่าวสารวงการเกม โทนสีเข้ม-ม่วง รองรับทั้ง Desktop และ Mobile</p>
+            <div class="tech-tags"><span>Figma</span><span>User Journey</span><span>Responsive</span></div>
+            <div class="project-links">
+              <a href="#" class="btn-small"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+              <a href="#" class="btn-small btn-small-primary"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section id="certificates" class="section">
+    <div class="container">
+      <p class="section-tag reveal">Verified</p>
+      <h2 class="section-title reveal">Certificates</h2>
+
+      <div class="cert-grid">
+        <div class="cert-card glass reveal">
+          <div class="cert-img"><i class="fa-solid fa-award" aria-hidden="true"></i></div>
+          <h3>Google IT Support Professional Certificate</h3>
+          <p class="cert-issuer">Coursera · 2024</p>
+          <a href="#" class="btn-small btn-small-primary">View Certificate</a>
+        </div>
+        <div class="cert-card glass reveal">
+          <div class="cert-img"><i class="fa-solid fa-award" aria-hidden="true"></i></div>
+          <h3>Google IT Automation with Python</h3>
+          <p class="cert-issuer">Coursera · 2024</p>
+          <a href="#" class="btn-small btn-small-primary">View Certificate</a>
+        </div>
+        <div class="cert-card glass reveal">
+          <div class="cert-img"><i class="fa-solid fa-award" aria-hidden="true"></i></div>
+          <h3>Google AI Essentials</h3>
+          <p class="cert-issuer">Coursera · 2024</p>
+          <a href="#" class="btn-small btn-small-primary">View Certificate</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <p class="section-tag reveal">Let's Talk</p>
+      <h2 class="section-title reveal">Contact Me</h2>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="info-card glass">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            <div><span>Email</span><p>sureesongnuttawut@gmail.com</p></div>
+          </div>
+          <div class="info-card glass">
+            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+            <div><span>Phone</span><p>095-942-3336</p></div>
+          </div>
+          <div class="info-card glass">
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            <div><span>Location</span><p>61 ถ.สุคนธสวัสดิ์ 14 แขวงลาดพร้าว เขตลาดพร้าว กทม. 10230</p></div>
+          </div>
+          <div class="social-icons">
+            <a href="#" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form glass reveal" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" name="name" placeholder=" " required>
+            <label for="name">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" name="email" placeholder=" " required>
+            <label for="email">Your Email</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
+            <label for="message">Your Message</label>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">
+            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send Message
+          </button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-content">
+    <a href="#hero" class="logo">NS<span>.</span></a>
+    <div class="social-icons">
+      <a href="#" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+    </div>
+    <p>&copy; <span id="year"></span> Nattawut Sureesong. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button id="backToTop" class="back-to-top" aria-label="Back to top">
+  <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
